@@ -28,8 +28,8 @@ Flask is a simple, lightweight, and minimalist web framework. It lacks some of t
 #### Flask
 | Pros                   | Cons                |
 |:----------------------:|:-------------------:|
-| Flexibility            |                     |
-| Good community support | Less out of the box |
+| Flexibility            | Less out of the box |
+| Good community support |                     |
 | Simpler                |                     |
 | Lighter                |                     |
 
