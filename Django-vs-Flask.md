@@ -7,3 +7,6 @@ Here is some of my research around Django and Flask. Feel free to edit this page
 
 
 ### Pros and cons
+
+### Resources
+* http://www.mindfiresolutions.com/blog/2018/05/flask-vs-django/
